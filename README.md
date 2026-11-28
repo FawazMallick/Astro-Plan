@@ -1,11 +1,12 @@
-# AstraPlan-UAV Firmware
+# AstraPlan-UAV Agentic Software
 
-Firmware for a natural-language drone mission agent (AI Agents for Engineers, CMU Fall 2026).
+Agentic software for a natural-language drone mission agent (AI Agents for Engineers, CMU Fall 2026).
 An operator types a mission in plain English, an LLM picks one action at a time, a deterministic
 safety layer checks every action, and the drone (simulator or real) executes it.
 
-Everything here sits between the LLM and the drone. The firmware does not depend on which LLM,
-simulator, camera, or drone is used: those plug in behind a small set of placeholder functions.
+Everything here sits between the LLM and the drone's own flight controller firmware, which is
+never modified. The software does not depend on which LLM, simulator, camera, or drone is used:
+those plug in behind a small set of placeholder functions.
 
 ## Architecture
 
@@ -31,7 +32,7 @@ Safety.watch():                              Safety.check_action()     -> approv
 ## Layout
 
 ```
-firmware/
+agentic_software/
   main.py              entry point, wires modules together (to be rewritten, see Status)
   common/data_types.py shared dataclasses
   llm/tools.py         tools the LLM can call + action parsing
@@ -121,7 +122,7 @@ Python 3.10+ (the code uses `X | Y` type syntax).
 pip install -r requirements.txt
 ```
 
-Run from inside `firmware/` so `from common.data_types import ...` resolves.
+Run from inside `agentic_software/` so `from common.data_types import ...` resolves.
 YOLOv8 weights (`yolov8n.pt`) download automatically on first run.
 
 ## Status
