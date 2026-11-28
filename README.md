@@ -1,12 +1,11 @@
 # AstraPlan-UAV Agentic Software
 
-Agentic software for a natural-language drone mission agent (AI Agents for Engineers, CMU Fall 2026).
+Agentic software for a natural-language drone mission agent.
 An operator types a mission in plain English, an LLM picks one action at a time, a deterministic
 safety layer checks every action, and the drone (simulator or real) executes it.
 
-Everything here sits between the LLM and the drone's own flight controller firmware, which is
-never modified. The software does not depend on which LLM, simulator, camera, or drone is used:
-those plug in behind a small set of placeholder functions.
+Everything here sits between the LLM and the drone. The software does not depend on which LLM,
+simulator, camera, or drone is used: those plug in behind a small set of placeholder functions.
 
 ## Architecture
 
