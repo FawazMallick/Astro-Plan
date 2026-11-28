@@ -1,10 +1,10 @@
-# AstraPlan-UAV Firmware
+# AstraPlan-UAV Software
 
-Firmware for a natural-language drone mission agent (AI Agents for Engineers, CMU Fall 2026).
+Software for a natural-language drone mission agent.
 An operator types a mission in plain English, an LLM picks one action at a time, a deterministic
 safety layer checks every action, and the drone (simulator or real) executes it.
 
-Everything here sits between the LLM and the drone. The firmware does not depend on which LLM,
+Everything here sits between the LLM and the drone. The software does not depend on which LLM,
 simulator, camera, or drone is used: those plug in behind a small set of placeholder functions.
 
 ## Architecture
